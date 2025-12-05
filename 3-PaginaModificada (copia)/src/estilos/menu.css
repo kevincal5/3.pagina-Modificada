@@ -1,0 +1,218 @@
+/* Importado en el componente: '../estilos/menu.css' */
+
+/* ----------------------------------- */
+/* Estilos Generales del Encabezado */
+/* ----------------------------------- */
+
+.header-carrito {
+    /* Define el encabezado como un contenedor flexible */
+    display: flex;
+    /* Distribuye el espacio entre el logo y el carrito */
+    justify-content: space-between;
+    /* Alinea verticalmente en el centro */
+    align-items: center;
+    /* Fondo oscuro para contraste */
+    background-color: #282c34;
+    /* Un poco de padding interior */
+    padding: 15px 30px;
+    /* Sombra para que destaque un poco */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    /* Asegura que el encabezado esté siempre arriba */
+    z-index: 1000;
+}
+
+/* ----------------------------------- */
+/* Estilo del Logo */
+/* ----------------------------------- */
+
+.logo {
+    /* Color de texto claro */
+    color: #61dafb;
+    /* Fuente más grande y negrita */
+    font-size: 1.8em;
+    font-weight: bold;
+    /* Estilo de fuente simple para el logo */
+    font-family: sans-serif;
+}
+
+/* ----------------------------------- */
+/* Contenedor del Menú/Carrito */
+/* ----------------------------------- */
+
+.menu-carrito-container {
+    /* Permite posicionar el desplegable de forma absoluta con respecto a este contenedor */
+    position: relative;
+}
+
+/* ----------------------------------- */
+/* Botón del Carrito (Visible) */
+/* ----------------------------------- */
+
+.menu-carrito {
+    /* Hace que el área sea clickeable y tenga forma de botón */
+    background-color: #61dafb;
+    color: #282c34;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    /* Alinea el ícono y el texto */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* Transición para un efecto suave al pasar el ratón */
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+.menu-carrito:hover {
+    /* Cambio de color al pasar el ratón */
+    background-color: #4fa3d1;
+}
+
+.icono-carrito {
+    /* Tamaño del ícono de carrito */
+    font-size: 1.5em;
+}
+
+/* ----------------------------------- */
+/* Carrito Desplegable (Oculto por defecto) */
+/* ----------------------------------- */
+
+.carrito-desplegable {
+    /* Posiciona el desplegable justo debajo del botón del carrito */
+    position: absolute;
+    /* Lo coloca a la derecha del contenedor del carrito */
+    right: 0;
+    /* Espacio debajo del botón */
+    top: 100%;
+    /* Fondo del desplegable */
+    background-color: #ffffff;
+    /* Borde y sombra para destacarlo */
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* Ancho máximo para el desplegable */
+    width: 300px;
+    /* Relleno interior */
+    padding: 10px;
+    /* Borde redondeado */
+    border-radius: 5px;
+    /* Inicialmente oculto (asumiendo que se maneja con JS/React) */
+    /* Para pruebas, podrías establecer: display: block; */
+    display: none; /* Asegúrate de que tu lógica de React/JS cambie esto a 'block' o 'flex' al hacer clic */
+    z-index: 100;
+    margin-top: 5px; /* Pequeño espacio entre el botón y el desplegable */
+}
+
+/* ----------------------------------- */
+/* Visibilidad del Desplegable (Ejemplo) */
+/* ----------------------------------- */
+/* Nota: La visibilidad se suele manejar con JavaScript/React. 
+    Si tienes una clase que se añade al contenedor padre: 
+    
+    .menu-carrito-container.active .carrito-desplegable {
+        display: block; 
+    } 
+*/
+
+
+/* ----------------------------------- */
+/* Estilo de los Items del Carrito */
+/* ----------------------------------- */
+
+#carrito-items-list {
+    /* Separa los ítems */
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    /* Permite desplazar si hay muchos items */
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.carrito-item {
+    display: flex;
+    /* Distribuye el nombre y el precio */
+    justify-content: space-between;
+    /* Pequeño margen entre ítems */
+    margin-bottom: 8px;
+    padding: 5px 0;
+    /* Color de texto oscuro */
+    color: #333;
+}
+
+.carrito-item-name {
+    /* Estilo para el nombre del producto */
+    font-size: 0.9em;
+}
+
+.carrito-item-price {
+    /* Estilo para el precio, en negrita */
+    font-weight: 600;
+    color: #007bff; /* Color que destaque */
+}
+
+/* ----------------------------------- */
+/* Estilo del Pie del Carrito */
+/* ----------------------------------- */
+
+.carrito-footer {
+    display: flex;
+    justify-content: space-between;
+    /* Fuente más grande y negrita para el total */
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #282c34;
+}
+
+#desplegable-total-precio {
+    /* Color de énfasis para el precio total final */
+    color: #dc3545;
+}
+
+/* --- Estilos generales para el contenedor de navegación --- */
+
+nav {
+    /* Fondo semi-transparente o sólido para el bloque */
+    background-color: #333; /* Gris oscuro */
+    padding: 15px 20px; /* Espaciado interno superior/inferior y a los lados */
+    display: flex; /* Permite alinear los elementos internos */
+    justify-content: flex-start; /* Alinea los elementos a la izquierda (o 'space-between' para repartirlos) */
+    align-items: center; /* Centra verticalmente los elementos */
+    font-family: Arial, sans-serif; /* Fuente legible */
+    border-bottom: 3px solid #007bff; /* Línea inferior de color primario */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Sombra sutil */
+}
+
+/* --- Estilos para los enlaces (Link) --- */
+
+nav a {
+    /* Heredado de Link de React Router, pero ajustamos el estilo */
+    color: #ffffff; /* Texto blanco */
+    text-decoration: none; /* Quita el subrayado predeterminado */
+    margin: 0 15px; /* Espacio entre los enlaces */
+    padding: 5px 10px; /* Espaciado interno para el área de clic */
+    transition: color 0.3s, background-color 0.3s; /* Transición suave para los efectos */
+    border-radius: 4px; /* Bordes ligeramente redondeados */
+    font-weight: 600; /* Texto seminegrita */
+}
+
+/* Efecto al pasar el ratón (hover) */
+nav a:hover {
+    color: #007bff; /* Color primario azul para el texto al pasar el ratón */
+    background-color: #444; /* Un fondo ligeramente más claro */
+    text-decoration: underline; /* Añade subrayado al hacer hover */
+}
+
+/* --- Estilos para la información del Carrito (span) --- */
+
+nav span {
+    color: #f8f8f8; /* Color de texto ligeramente más claro que el de los enlaces */
+    margin-left: auto; /* Empuja el carrito a la derecha si no se usa justify-content: space-between */
+    padding: 5px 10px;
+    font-size: 0.95em; /* Tamaño de fuente un poco más pequeño */
+    font-weight: 400;
+    /* Destacar el total */
+    /* Aquí podrías añadir un color diferente para el total si quisieras:
+    border: 1px solid #007bff;
+    border-radius: 4px; */
+}

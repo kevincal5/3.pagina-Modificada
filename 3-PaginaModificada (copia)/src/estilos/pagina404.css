@@ -1,0 +1,78 @@
+/* ========================================
+Estilos para la Página 404
+========================================
+*/
+
+.Pagina404Container {
+    /* Centrado en el contexto del main */
+    margin-left: 600px;
+}
+
+.contenido {
+    /* Rellena el espacio vertical del main para que se vea centrado */
+    margin: 10px auto;
+     /* Centra el contenido en el medio de la pantalla */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-right: 650px;
+    border-radius: 12px;
+    width: 670px;
+    min-height: 70vh;
+    padding: 10px 10px;
+    box-shadow: var(--shadow-md);
+    background-color: var(--color-light-bg);
+    /* Fondo blanco o claro */
+}
+
+/* Título principal del error (404) */
+.Pagina404Container h1 {
+    font-size: 6em;
+    /* Muy grande para captar la atención */
+    color: var(--color-primary);
+    margin-bottom: 0px;
+    font-weight: 800;
+    /* Efecto sutil de sombra de texto */
+    text-shadow: 2px 2px 4px rgba(0, 123, 255, 0.2);
+}
+
+/* Subtítulo (Página No Encontrada) */
+.Pagina404Container h2 {
+    font-size: 2em;
+    color: var(--color-text);
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+/* Mensaje explicativo */
+.Pagina404Container p {
+    font-size: 1.1em;
+    color: var(--color-secondary);
+    margin-bottom: 30px;
+    max-width: 80%;
+}
+
+/* Estilo del enlace para volver al inicio */
+.Pagina404Container a {
+    /* Estilo de botón primario */
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--color-primary);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 25px;
+    /* Botón redondeado */
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.1s;
+    box-shadow: 0 4px 6px rgba(0, 123, 255, 0.3);
+}
+
+.Pagina404Container a:hover {
+    background-color: #0056b3;
+    /* Un azul más oscuro al pasar el ratón */
+    transform: translateY(-2px);
+    /* Pequeño efecto de levantamiento */
+    box-shadow: 0 6px 8px rgba(0, 123, 255, 0.4);
+}

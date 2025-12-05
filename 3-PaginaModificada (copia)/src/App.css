@@ -1,0 +1,34 @@
+/* ========================================
+1. Estilos Globales y Reset
+========================================
+*/
+
+:root {
+    --color-primary: #007bff; /* Azul vibrante */
+    --color-secondary: #6c757d; /* Gris para acentos */
+    --color-background: #f4f7f9; /* Fondo de la página, muy claro */
+    --color-text: #333;
+    --color-light-bg: #ffffff;
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --shadow-sm: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.App {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}

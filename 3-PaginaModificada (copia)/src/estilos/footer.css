@@ -1,0 +1,67 @@
+/* --- Contenedor Principal --- */
+.container {
+    max-width: 600px; /* Limita el ancho para mejor lectura */
+    margin: 30px auto; /* Centra el componente en la página */
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Estilo para Cada Ítem del Carrito --- */
+.carrito-item {
+    display: flex;
+    justify-content: space-between; /* Distribuye los elementos */
+    align-items: center; /* Alineación vertical */
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.carrito-item:last-child {
+    border-bottom: none; /* Remueve la línea del último ítem */
+    margin-bottom: 15px; /* Espacio antes del total */
+}
+
+/* --- Nombre del Producto --- */
+.carrito-item-name {
+    flex-grow: 1; /* Permite que el nombre ocupe el espacio restante */
+    font-weight: bold;
+    color: #333;
+    padding-right: 15px; /* Espacio a la derecha del nombre */
+}
+
+/* --- Precio del Producto --- */
+.carrito-item-price {
+    font-weight: 600;
+    color: #007bff; /* Color azul para destacar el precio */
+    min-width: 70px; /* Asegura un ancho mínimo para el precio */
+    text-align: right;
+    margin-right: 15px;
+}
+
+/* --- Botón de Eliminación (X) --- */
+.eliminar-producto-btn {
+    background-color: #dc3545; /* Rojo para la acción de eliminar */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.eliminar-producto-btn:hover {
+    background-color: #c82333;
+}
+
+/* --- Sección del Total del Carrito --- */
+.carrito-total {
+    padding-top: 15px;
+    border-top: 2px solid #ddd; /* Separador más grueso */
+    text-align: right;
+    font-size: 1.5em; /* Mayor tamaño para el total */
+    font-weight: bold;
+    color: #28a745; /* Color verde para destacar el total */
+}

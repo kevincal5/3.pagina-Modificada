@@ -1,0 +1,28 @@
+{
+  "productos": [
+    {
+      "id":"1",
+      "url": "./imagenes/destiny.jpg",
+      "nombre": "Destiny",
+      "precio": 19.99
+    },
+    {
+      "id":"2",
+      "url": "./imagenes/mgs3.jpg",
+      "nombre": "Metal gear solid 3",
+      "precio": 29.99
+    },
+    {
+      "id":"3",
+      "url": "./imagenes/tlou.jpg",
+      "nombre": "The last of us",
+      "precio": 37.95
+    },
+    {
+      "id":"4",
+      "url": "./imagenes/uncharted.jpg",
+      "nombre": "Uncharted",
+      "precio": 20.00
+    }
+  ]
+}
